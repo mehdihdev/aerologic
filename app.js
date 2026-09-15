@@ -1,7 +1,7 @@
 "use strict";
 
 const GEOJSON_URL = "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json";
-const COUNTRY_API_URL = "https://restcountries.com/v3.1/all?fields=name,flag,altSpellings,cca2";
+const COUNTRY_API_URL = "/api/countries";
 
 const STATUS = {
   VISA_FREE: "visa-free",
