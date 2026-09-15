@@ -4,5 +4,6 @@
     { "source": "/api/health", "destination": "/api/health" },
     { "source": "/api/visa-status", "destination": "/api/visa-status" },
     { "source": "/api/visa-matrix", "destination": "/api/visa-matrix" }
+    { "source": "/api/countries", "destination": "/api/countries" }
   ]
 }
